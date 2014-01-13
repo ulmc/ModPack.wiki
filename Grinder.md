@@ -1,3 +1,4 @@
+## Grinder — специальный блок для добавления к предметам особых свойств.
 ### GUI:
 ![Grinder GUI](http://share.bormoshka.ru/ulmcModpack/ScreenShot30.png)
 
