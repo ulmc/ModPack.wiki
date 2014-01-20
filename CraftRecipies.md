@@ -6,7 +6,7 @@
 ## Grinder
 ![Wooden Blank](http://ulmc.ru/modpack/pics/recipe/woodenGrindstoneBlank.png)
 ![Iron Blank](http://ulmc.ru/modpack/pics/recipe/ironGrindstoneBlank.png)
-![Coarse Grindstone](http://ulmc.ru/modpack/pics/recipe/coarseGrindsotne.png)
+![Coarse Grindstone](http://ulmc.ru/modpack/pics/recipe/coarseGrindstone.png)
 ![Enchansed Grindstone](http://ulmc.ru/modpack/pics/recipe/enchansedGrindstone.png)
 ![Diamond Grindstone](http://ulmc.ru/modpack/pics/recipe/grindDiamond.png)
 
