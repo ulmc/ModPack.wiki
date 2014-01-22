@@ -1,7 +1,7 @@
 ### Основные фишки мода:
 * [Посмертный контейнер - блок костей.](https://github.com/ulmc/ModPack/wiki/PileOfBones)
 * [Grinder - точильные камни, спец. блок](https://github.com/ulmc/ModPack/wiki/Grinder).
-* [ThievesCraft - Приватный сундук, запираемый на ключ, отмычки, ключи, ловушки и т.п.](https://github.com/ulmc/ModPack/wiki/ThievesCraft).
+* [ThievesCraft](https://github.com/ulmc/ModPack/wiki/ThievesCraft) - Приватный сундук, запираемый на ключ, отмычки, ключи, ловушки и т.п.
 * [Survival Season](https://github.com/ulmc/ModPack/wiki/SurvivalSeason): Штрафы и повреждения от нахождения в экстримальных биомах от холода или жары. Можно греться рядом с огнём, замерзать насмерть в шторм, купаясь в ледяной воде, или укрываться от палящего солнца пустыни. Дополнительные элементы одежды - теплая одежда, утепленная боевая броня, легкая одежда. Напитки/микстуры/алкоголь/настойки. Новые эффекты.
 * [Специальная броня и одежда](https://github.com/ulmc/ModPack/wiki/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%B1%D1%80%D0%BE%D0%BD%D1%8F-%D0%B8-%D0%BE%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0)
 * [CraftRecipies](https://github.com/ulmc/ModPack/wiki/CraftRecipies) - рецепты крафта
